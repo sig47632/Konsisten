@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian_bg">#FF0B0C0E</color>
+    <color name="obsidian_surface">#FF13151A</color>
+    <color name="amber_accent">#FFF5A623</color>
+    <color name="sage_accent">#FF34D399</color>
+    <color name="coral_alert">#FFF87171</color>
+</resources>

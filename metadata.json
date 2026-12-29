@@ -1,0 +1,6 @@
+{
+  "name": "Konsisten",
+  "description": "Launcher Android gelap dan minimalis untuk membangun konsistensi harian dengan todo, streak, batas screen time, dan pengelola file lokal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

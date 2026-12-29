@@ -1,0 +1,101 @@
+<resources>
+    <string name="app_name">Konsisten</string>
+    <string name="accessibility_service_label">Konsisten — Pengaman Batas Waktu</string>
+    <string name="accessibility_service_description">Mendeteksi aplikasi yang sedang dibuka agar dapat diblokir otomatis ketika batas waktu harian habis, termasuk jika dibuka melalui notifikasi. Data tetap di perangkat Anda.</string>
+
+    <!-- Navigation & General -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_apps">Aplikasi</string>
+    <string name="nav_todos">Todo</string>
+    <string name="nav_limits">Batas</string>
+    <string name="nav_files">File</string>
+    <string name="nav_permissions">Izin</string>
+    <string name="nav_settings">Pengaturan</string>
+    <string name="action_back">Kembali</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_confirm">Ya, Lanjutkan</string>
+    <string name="action_close">Tutup</string>
+    <string name="action_refresh">Segarkan</string>
+
+    <!-- Home -->
+    <string name="home_search_apps">Cari aplikasi</string>
+    <string name="home_streak_unit">hari</string>
+    <string name="home_streak_title">Streak Konsisten</string>
+    <string name="home_todo_empty">Belum ada todo hari ini. Tambahkan untuk mulai membangun streak.</string>
+    <string name="home_weather_loading">Memuat cuaca…</string>
+    <string name="home_weather_offline">Cuaca tidak tersedia</string>
+    <string name="home_dock_title">Dock Favorit</string>
+    <string name="home_dock_empty_slot">Tambah</string>
+    <string name="home_lock_after_18">Terkunci s.d. 00.00</string>
+    <string name="home_all_done">Semua selesai hari ini</string>
+
+    <!-- App Drawer -->
+    <string name="apps_search_hint">Cari aplikasi…</string>
+    <string name="apps_sort_az">A–Z</string>
+    <string name="apps_sort_frequent">Sering Dipakai</string>
+    <string name="apps_sort_recent">Terbaru</string>
+    <string name="apps_blacklist_manage">Aplikasi Tersembunyi</string>
+    <string name="apps_empty_search">Tidak ada aplikasi yang cocok.</string>
+    <string name="apps_action_open">Buka</string>
+    <string name="apps_action_pin_dock">Pasang ke Dock</string>
+    <string name="apps_action_unpin_dock">Lepas dari Dock</string>
+    <string name="apps_action_set_limit">Atur Batas Waktu</string>
+    <string name="apps_action_hide">Sembunyikan (Blacklist)</string>
+    <string name="apps_action_unhide">Tampilkan Kembali</string>
+    <string name="apps_action_info">Info Aplikasi</string>
+    <string name="apps_action_uninstall">Uninstall</string>
+
+    <!-- Todos & Streak -->
+    <string name="todo_title">Todo &amp; Streak</string>
+    <string name="todo_add">Tambah Todo</string>
+    <string name="todo_edit">Ubah Todo</string>
+    <string name="todo_input_hint">Apa fokusmu hari ini?</string>
+    <string name="todo_best_streak">Terbaik</string>
+    <string name="todo_lock_notice">Setelah pukul 18.00, todo tidak dapat dihapus agar streak tetap jujur.</string>
+    <string name="todo_cannot_delete_after_18">Todo terkunci setelah pukul 18.00</string>
+    <string name="todo_delete_confirm_title">Hapus todo ini?</string>
+    <string name="todo_delete_confirm_msg">Tindakan ini akan menghapus todo dari daftar hari ini.</string>
+    <string name="todo_reminder_channel_name">Pengingat Todo &amp; Streak</string>
+    <string name="todo_reminder_channel_desc">Pengingat pukul 18.00 dan 21.00 jika masih ada todo yang belum selesai.</string>
+
+    <!-- Screen Time & App Limits -->
+    <string name="limits_title">Waktu Layar &amp; Batas</string>
+    <string name="limits_today_total">Total Hari Ini</string>
+    <string name="limits_top_apps">Aplikasi Terlama</string>
+    <string name="limits_no_permission_title">Akses Penggunaan Diperlukan</string>
+    <string name="limits_no_permission_desc">Aktifkan akses UsageStats agar Konsisten dapat menghitung waktu layar dan menerapkan batas harian.</string>
+    <string name="limits_open_settings">Aktifkan Izin</string>
+    <string name="limits_set_limit">Atur Batas Harian</string>
+    <string name="limits_remove_limit">Hapus Batas</string>
+    <string name="limits_blocked_title">Batas Waktu Habis</string>
+    <string name="limits_blocked_back_home">Kembali ke Beranda</string>
+    <string name="limits_channel_name">Peringatan Batas Aplikasi</string>
+    <string name="limits_channel_desc">Notifikasi saat sisa waktu aplikasi tinggal 5 menit atau saat diblokir.</string>
+
+    <!-- File Manager -->
+    <string name="files_title">Pengelola File</string>
+    <string name="files_search_hint">Cari file atau folder…</string>
+    <string name="files_cat_all">Folder</string>
+    <string name="files_cat_images">Gambar</string>
+    <string name="files_cat_videos">Video</string>
+    <string name="files_cat_docs">Dokumen</string>
+    <string name="files_cat_downloads">Unduhan</string>
+    <string name="files_cat_apk">APK</string>
+    <string name="files_paste_here">Tempel di Sini</string>
+    <string name="files_new_folder">Folder Baru</string>
+    <string name="files_rename">Ganti Nama</string>
+    <string name="files_copy">Salin</string>
+    <string name="files_move">Pindah</string>
+    <string name="files_open">Buka</string>
+    <string name="files_delete_title">Hapus file?</string>
+    <string name="files_empty_folder">Folder ini kosong.</string>
+
+    <!-- Permissions -->
+    <string name="perm_title">Panduan Izin</string>
+    <string name="perm_active">Aktif</string>
+    <string name="perm_inactive">Belum Aktif</string>
+    <string name="perm_enable">Aktifkan</string>
+    <string name="perm_manage">Kelola</string>
+</resources>
